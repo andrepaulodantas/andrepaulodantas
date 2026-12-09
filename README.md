@@ -11,18 +11,14 @@ Django), Java (Spring Boot), PostgreSQL, PowerBI, Kafka, Azure, Docker, Kubernet
 experienced with frontend and backend JavaScript frameworks like Angular, ReactJS, NextJS, and NodeJS. I am passionate about
 creating intelligent, automated, and highly efficient solutions that bridge the gap between research and real-world application, ele-
 vating the performance and quality of processes across diverse domains.</p>
-<a href="https://www.instagram.com/andrepaulodantas/)">
-  <img align="left" alt="André Instagram" width="22px" src="https://raw.githubusercontent.com/hussainweb/hussainweb/main/icons/instagram.png" />
-</a>
-<a href="https://www.linkedin.com/in/andr%C3%A9-ara%C3%BAjo-msc-mit/)">
-  <img align="left" alt="André LinkedIN" width="22px" src="https://raw.githubusercontent.com/hussainweb/hussainweb/main/icons/linkedin.png" />
-</a>
+<a href="https://www.linkedin.com/in/andr%C3%A9-ara%C3%BAjo-msc-mit"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
 
 ![](https://visitor-badge.glitch.me/badge?page_id=andrepaulodantas.andrepaulodantas)
 
 <h2>⚡️ A Few Quick Facts</h2>
 <ul>
-<li>🔭 I’m PhD Candidate.</li>
+<li>🔭 I’m PhD in Computer Science at UFF.</li>
 <li>🧐 Learning about <strong>serverless architectures</strong>, <strong>distributed systems</strong>, <strong>machine learning</strong>, <strong>React</strong>, <strong>NodeJS</strong>, <strong>TypeScript</strong> and a bit of <strong>cryptocurrencies</strong>.</li>
 <li>👨‍💻</li><li>📝</li><li>💬</li><li>📙</li><li>🎉</li>
 </ul>
