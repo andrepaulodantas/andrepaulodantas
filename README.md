@@ -37,6 +37,19 @@ const engdeveloper = {
 }
 ```
 
+<h2>🌟 Featured Portfolio Projects</h2>
+<p>Full-stack portfolio applications built with FastAPI and Next.js. Each repository includes a working API, an interactive frontend, and documented workflows.</p>
+
+| Project | Repository | Description |
+| --- | --- | --- |
+| **StructLab** | [portfolio-data-structures](https://github.com/andrepaulodantas/portfolio-data-structures) | Interactive Data Structures & Algorithms visualizer with live operation traces and empirical Big-O benchmarks. |
+| **TrackSight** | [portfolio-computer-vision-tracking](https://github.com/andrepaulodantas/portfolio-computer-vision-tracking) | Real-time multi-object tracking and computer vision scene analytics studio. |
+| **PulseML** | [portfolio-mlops](https://github.com/andrepaulodantas/portfolio-mlops) | End-to-end MLOps platform with feature drift monitoring, experiment tracking, and a model registry. |
+| **KubePulse** | [portfolio-kubernetes](https://github.com/andrepaulodantas/portfolio-kubernetes) | Kubernetes control-plane simulator, workload scheduler, and cluster telemetry dashboard. |
+| **TokenPress** | [portfolio-llm-compression](https://github.com/andrepaulodantas/portfolio-llm-compression) | LLM prompt/token compression, lossless text compression benchmarks (`zlib`/`gzip`/`bz2`/`lzma`), and an image compression lab (JPEG/WebP/PNG/SVD with PSNR & SSIM). |
+
+<p><em>Stack for every project: FastAPI + Next.js</em></p>
+
 <h2>🚀 Some Tools I Use</h2>
 <p align="left">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="25" height="25" />
