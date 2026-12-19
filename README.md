@@ -99,23 +99,19 @@ const engdeveloper = {
   </tr>
   <tr>
     <td colspan="2" align="center" valign="top">
-      <table width="50%" align="center">
-        <tr>
-          <td valign="top">
-            <p><strong><a href="https://github.com/andrepaulodantas/portfolio-llm-compression">TokenPress</a></strong></p>
-            <a href="https://github.com/andrepaulodantas/portfolio-llm-compression">
-              <img src="https://raw.githubusercontent.com/andrepaulodantas/portfolio-llm-compression/main/docs/screenshot.png" alt="TokenPress LLM token, text, and image compression studio" width="420" />
-            </a>
-            <p>LLM prompt and token compression, lossless text benchmarks, and an image compression lab with PSNR and SSIM.</p>
-            <p>
-              <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-              <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-              <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-              <img src="https://img.shields.io/badge/CI-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
-            </p>
-          </td>
-        </tr>
-      </table>
+      <p align="center"><strong><a href="https://github.com/andrepaulodantas/portfolio-llm-compression">TokenPress</a></strong></p>
+      <p align="center">
+        <a href="https://github.com/andrepaulodantas/portfolio-llm-compression">
+          <img src="https://raw.githubusercontent.com/andrepaulodantas/portfolio-llm-compression/main/docs/screenshot.png" alt="TokenPress LLM token, text, and image compression studio" width="420" />
+        </a>
+      </p>
+      <p align="center">LLM prompt and token compression, lossless text benchmarks, and an image compression lab with PSNR and SSIM.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/CI-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
+      </p>
     </td>
   </tr>
 </table>
