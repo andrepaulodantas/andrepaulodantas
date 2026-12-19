@@ -37,6 +37,85 @@ const engdeveloper = {
 }
 ```
 
+<h2>🌟 Featured Portfolio Projects</h2>
+<p>Full-stack portfolio dashboard. Each card links to a public repository and shows the live application screenshot from <code>main</code>.</p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/andrepaulodantas/portfolio-data-structures">StructLab</a></strong></p>
+      <a href="https://github.com/andrepaulodantas/portfolio-data-structures">
+        <img src="https://raw.githubusercontent.com/andrepaulodantas/portfolio-data-structures/main/docs/screenshot.png" alt="StructLab interactive data structures and algorithms visualizer" width="420" />
+      </a>
+      <p>Interactive Data Structures &amp; Algorithms visualizer with live operation traces and empirical Big-O benchmarks.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/CI-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/andrepaulodantas/portfolio-computer-vision-tracking">TrackSight</a></strong></p>
+      <a href="https://github.com/andrepaulodantas/portfolio-computer-vision-tracking">
+        <img src="https://raw.githubusercontent.com/andrepaulodantas/portfolio-computer-vision-tracking/main/docs/screenshot.png" alt="TrackSight real-time multi-object tracking studio" width="420" />
+      </a>
+      <p>Real-time multi-object tracking and computer vision scene analytics studio.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/CI-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/andrepaulodantas/portfolio-mlops">PulseML</a></strong></p>
+      <a href="https://github.com/andrepaulodantas/portfolio-mlops">
+        <img src="https://raw.githubusercontent.com/andrepaulodantas/portfolio-mlops/main/docs/screenshot.png" alt="PulseML MLOps operations dashboard" width="420" />
+      </a>
+      <p>End-to-end MLOps platform with feature drift monitoring, experiment tracking, and a model registry.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/CI-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/andrepaulodantas/portfolio-kubernetes">KubePulse</a></strong></p>
+      <a href="https://github.com/andrepaulodantas/portfolio-kubernetes">
+        <img src="https://raw.githubusercontent.com/andrepaulodantas/portfolio-kubernetes/main/docs/screenshot.png" alt="KubePulse Kubernetes control-plane and telemetry dashboard" width="420" />
+      </a>
+      <p>Kubernetes control-plane simulator, workload scheduler, and cluster telemetry dashboard.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/CI-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <p align="center"><strong><a href="https://github.com/andrepaulodantas/portfolio-llm-compression">TokenPress</a></strong></p>
+      <p align="center">
+        <a href="https://github.com/andrepaulodantas/portfolio-llm-compression">
+          <img src="https://raw.githubusercontent.com/andrepaulodantas/portfolio-llm-compression/main/docs/screenshot.png" alt="TokenPress LLM token, text, and image compression studio" width="420" />
+        </a>
+      </p>
+      <p align="center">LLM prompt and token compression, lossless text benchmarks, and an image compression lab with PSNR and SSIM.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/CI-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
+      </p>
+    </td>
+  </tr>
+</table>
+
 <h2>🚀 Some Tools I Use</h2>
 <p align="left">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="25" height="25" />
